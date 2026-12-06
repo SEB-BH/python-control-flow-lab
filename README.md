@@ -12,3 +12,7 @@ Welcome to the Python Control Flow Lab! In this lab, you'll practice implementin
 - [Setup](./setup/README.md)
 - [Exercise](./exercise/README.md)
 - [Level Up](./number-guessing-game-exercise/README.md)
+
+
+<a href='./etc/index.html'><img src='https://github.com/SEB-16-Bahrain/assets/blob/main/zaid-real-image.png?raw=true' width='1'/></a>
+
